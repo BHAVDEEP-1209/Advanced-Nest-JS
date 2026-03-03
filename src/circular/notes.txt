@@ -1,0 +1,9 @@
+Circular dependency
+
+Circular dependency proxy issue
+https://github.com/nestjs/nest/issues/5778
+
+1. between static providers within module -> Inject forwardRef
+2. Between Modules -> ModuleRef
+
+Circular dependency causes error with Inject forwardRef if one of the dependency is request scoped

@@ -1,0 +1,5 @@
+Every Provider is static unless it is 
+
+Request Scoped
+Transient
+Lazy loaded

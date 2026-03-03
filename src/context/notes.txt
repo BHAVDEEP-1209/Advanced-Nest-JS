@@ -1,0 +1,5 @@
+everything has context
+
+Context ID -> relates to one dependency Injection tree
+
+Getting new Instance is very different from getting new Context ID
